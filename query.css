@@ -1,0 +1,79 @@
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Tablet screens */
+@media (max-width: 768px) {
+  .tip-calculation {
+    grid-template-columns: 1fr; /* stack sections */
+    width: 90%;
+    padding: 2rem;
+    gap: 2rem;
+  }
+
+  .right-content {
+    padding: 2rem;
+  }
+
+  .tip-value {
+    font-size: 3rem;
+  }
+
+  .btn,
+  .custom-tip-percent {
+    font-size: 1.8rem;
+    padding: 0.6rem 0;
+  }
+
+  .reset {
+    margin-top: 2rem;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 480px) {
+  html {
+    font-size: 55%; /* smaller root font size */
+  }
+
+  .tip-calculation {
+    width: 95%;
+    padding: 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .right-content {
+    padding: 1.5rem;
+  }
+
+  /* Stack all tip buttons in one column */
+  .flex-one {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .tip-button {
+    display: flex;
+    gap: 1rem;
+  }
+
+  .btn,
+  .custom-tip-percent {
+    width: 100%;
+    font-size: 1.6rem;
+    padding: 0.8rem 0;
+  }
+
+  .tip-value {
+    font-size: 2.8rem;
+  }
+
+  .reset {
+    font-size: 1.4rem;
+    padding: 0.8rem 0;
+  }
+
+  .footer-content {
+    font-size: 1rem;
+    margin-top: 1.5rem;
+  }
+}
